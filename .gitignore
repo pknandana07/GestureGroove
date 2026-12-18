@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables
+.env
+
+# Spotify authentication tokens
+backend/.spotify_tokens.json
+backend/.spotify_tokens.json.tmp
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+
+# Dataset (not required for normal inference)
+data/

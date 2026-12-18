@@ -1,0 +1,519 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GestureGroove | Music Meets Movement</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- ==============================
+         SIDEBAR
+    =============================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-wave-square"></i>
+            <span>GestureGroove</span>
+        </div>
+
+        <nav class="sidebar-nav">
+
+            <a href="#" class="nav-link active" data-page="home">
+                <i class="fa-solid fa-house"></i>
+                Home
+            </a>
+
+            <a href="#" class="nav-link" data-page="gesture">
+                <i class="fa-solid fa-hand"></i>
+                Gesture Studio
+            </a>
+
+            <a href="#" class="nav-link" data-page="now-playing">
+                <i class="fa-solid fa-music"></i>
+                Now Playing
+            </a>
+
+        </nav>
+
+        <div class="sidebar-section">
+
+            <h4>YOUR LIBRARY</h4>
+
+            <a href="#" class="nav-link" data-page="recent">
+                <i class="fa-regular fa-clock"></i>
+                Recently Played
+            </a>
+
+            <a href="#" class="nav-link" data-page="liked">
+                <i class="fa-solid fa-heart"></i>
+                Liked Songs
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+            <span>AI-powered music experience</span>
+        </div>
+
+    </aside>
+
+
+    <!-- ==============================
+         MAIN CONTENT
+    =============================== -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div class="topbar-arrows">
+
+                <button type="button">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+
+                <button type="button">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            </div>
+
+            <div class="profile">
+                <i class="fa-solid fa-circle-user"></i>
+                <span>My Space</span>
+            </div>
+
+        </header>
+
+
+        <!-- ==============================
+             HOME VIEW
+        =============================== -->
+
+        <section class="page-view" id="homeView">
+
+            <section class="hero">
+
+                <div class="hero-content">
+
+                    <span class="hero-tag">MUSIC REIMAGINED</span>
+
+                    <h1>
+                        Your Hands.<br>
+                        Your Music.<br>
+                        <span>Your Groove.</span>
+                    </h1>
+
+                    <p>
+                        Control your music with simple hand gestures.
+                        No clicks. No touch. Just move.
+                    </p>
+
+                    <button class="primary-button" id="startButton">
+                        <i class="fa-solid fa-hand-sparkles"></i>
+                        Start Gesture Control
+                    </button>
+
+                </div>
+
+                <div class="hero-visual">
+
+                    <div class="hero-circle">
+                        <i class="fa-solid fa-hand-peace"></i>
+                    </div>
+
+                    <div class="floating-icon icon-one">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+
+                    <div class="floating-icon icon-two">
+                        <i class="fa-solid fa-volume-high"></i>
+                    </div>
+
+                    <div class="floating-icon icon-three">
+                        <i class="fa-solid fa-play"></i>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- QUICK ACCESS -->
+
+            <section class="quick-access">
+
+                <h2>Quick Access</h2>
+
+                <div class="quick-cards">
+
+                    <div class="quick-card" data-page="gesture">
+                        <i class="fa-solid fa-hand"></i>
+                        <span>Gesture Control</span>
+                    </div>
+
+                    <div class="quick-card" data-page="liked">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>Liked Songs</span>
+                    </div>
+
+                    <div class="quick-card" data-page="recent">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>Recently Played</span>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- GESTURE GUIDE -->
+
+            <section class="gesture-section">
+
+                <h2>Gesture Guide</h2>
+
+                <p class="section-subtitle">
+                    Control your music using these simple gestures.
+                </p>
+
+                <div class="gesture-cards">
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand"></i>
+                        <h3>Open Palm</h3>
+                        <p>Play Music</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand-fist"></i>
+                        <h3>Fist</h3>
+                        <p>Pause Music</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand-peace"></i>
+                        <h3>Peace Sign</h3>
+                        <p>Next Track</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        <h3>Thumbs Up</h3>
+                        <p>Like Song</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- ==============================
+             GESTURE STUDIO VIEW
+        =============================== -->
+
+        <section class="page-view" id="gestureView" hidden>
+
+            <h1>Gesture Studio</h1>
+
+            <p class="section-subtitle">
+                Control Spotify using your hand movements.
+            </p>
+
+            <div class="gesture-section">
+
+                <div class="gesture-cards">
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand"></i>
+                        <h3>Open Palm</h3>
+                        <p>Play Music</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand-fist"></i>
+                        <h3>Fist</h3>
+                        <p>Pause Music</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-hand-peace"></i>
+                        <h3>Peace Sign</h3>
+                        <p>Next Track</p>
+                    </div>
+
+                    <div class="gesture-card">
+                        <i class="fa-solid fa-thumbs-up"></i>
+                        <h3>Thumbs Up</h3>
+                        <p>Like Song</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <button class="primary-button" id="studioStartButton">
+                <i class="fa-solid fa-hand-sparkles"></i>
+                Start Gesture Control
+            </button>
+
+            <button class="primary-button" id="stopButton">
+                <i class="fa-solid fa-stop"></i>
+                Stop Gesture Control
+            </button>
+
+            <p id="gestureStatus">
+                Gesture control is currently inactive.
+            </p>
+
+        </section>
+
+
+        <!-- ==============================
+             NOW PLAYING VIEW
+        =============================== -->
+
+        <section class="page-view" id="nowPlayingView" hidden>
+
+            <h1>Now Playing</h1>
+
+            <p class="section-subtitle">
+                Your currently playing Spotify track.
+            </p>
+
+            <div class="gesture-card">
+
+                <div id="nowPlayingCover">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+
+                <h2 id="nowPlayingTitle">No song playing</h2>
+
+                <p id="nowPlayingArtist">
+                    Play something on Spotify
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             RECENTLY PLAYED VIEW
+        =============================== -->
+
+        <section class="page-view" id="recentView" hidden>
+
+            <div class="playlist-header recent-header">
+
+                <div class="playlist-cover recent-cover">
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+                </div>
+
+                <div class="playlist-info">
+
+                    <span class="playlist-type">PLAYLIST</span>
+
+                    <h1>Recently Played</h1>
+
+                    <p>
+                        Your recently played music, all in one place.
+                    </p>
+
+                    <span class="playlist-count" id="recentSongCount">
+                        Your listening history
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRACK TABLE HEADER -->
+
+            <div class="song-table-header">
+
+                <span>#</span>
+
+                <span>Title</span>
+
+                <span>Album</span>
+
+                <span>Date Played</span>
+
+            </div>
+
+
+            <!-- SONGS FROM SPOTIFY -->
+
+            <div class="song-list" id="recentSongsList">
+
+                <p>Loading recently played songs...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ==============================
+             LIKED SONGS VIEW
+        =============================== -->
+
+        <section class="page-view" id="likedView" hidden>
+
+            <div class="playlist-header liked-header">
+
+                <div class="playlist-cover liked-cover">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+
+                <div class="playlist-info">
+
+                    <span class="playlist-type">PLAYLIST</span>
+
+                    <h1>Liked Songs</h1>
+
+                    <p>
+                        Your favourite tracks, collected in one place.
+                    </p>
+
+                    <span class="playlist-count" id="likedSongCount">
+                        Your music collection
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- TRACK TABLE HEADER -->
+
+            <div class="song-table-header">
+
+                <span>#</span>
+
+                <span>Title</span>
+
+                <span>Album</span>
+
+                <span>Date Added</span>
+
+            </div>
+
+
+            <!-- SONGS FROM SPOTIFY -->
+
+            <div class="song-list" id="likedSongsList">
+
+                <p>Loading your liked songs...</p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==============================
+         BOTTOM MUSIC PLAYER
+    =============================== -->
+
+    <footer class="music-player">
+
+        <!-- TRACK INFORMATION -->
+
+        <div class="track-info">
+
+            <div class="album-cover" id="albumCover">
+                <i class="fa-solid fa-music"></i>
+            </div>
+
+            <div class="track-details">
+
+                <h4 id="trackTitle">No song playing</h4>
+
+                <p id="trackArtist">
+                    Play something on Spotify
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PLAYER CONTROLS -->
+
+        <div class="player-controls">
+
+            <div class="control-buttons">
+
+                <button class="control-button" id="previousButton">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+
+                <button class="control-button play-button" id="playButton">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button class="control-button" id="nextButton">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+
+            </div>
+
+
+            <!-- PROGRESS BAR -->
+
+            <div class="progress-container">
+
+                <span id="currentTime">0:00</span>
+
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+
+                <span id="totalTime">0:00</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- VOLUME -->
+
+        <div class="player-extra">
+            <i class="fa-solid fa-volume-high"></i>
+        </div>
+
+    </footer>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script src="script.js"></script>
+
+</body>
+</html>
